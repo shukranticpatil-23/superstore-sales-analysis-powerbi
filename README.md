@@ -46,13 +46,13 @@ powerbi-superstore-dashboard/
 - DAX (Profit Margin measure)
 - Dataset: Sample Superstore
 
-## Key Insights
-_Add 3–5 findings here after reviewing the dashboard, for example: top-selling category, most profitable region, sub-categories with negative profit._
 
-## Screenshots
-_Add a screenshot of the dashboard to `docs/` and link it here:_
 
-`![Dashboard](docs/dashboard.png)`
+
+
+
+
+
 
 ## Author
-Your Name – your.email@example.com
+Your Name – shukranticpatil@gmail.com
